@@ -5,7 +5,7 @@ permalink: /diet-resources/
 description: Patient handouts on nutrition and cholesterol.
 back_url: /
 back_label: Back to all resources
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 noindex: true
 sitemap: false
 ---

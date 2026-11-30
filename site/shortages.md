@@ -9,7 +9,7 @@ back_label: Back to all resources
 permalink: /shortages/
 ---
 
-<p>This snapshot includes active shortage reports with a reported estimated end date; reports without one are excluded. Estimated dates may change and do not guarantee local stock. Use <a href="https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-shortages/information-health-care-providers.html">Health Canada’s guidance on finding current shortage reports</a> and consult your pharmacy about local availability.</p>
+<p>This snapshot includes active shortage reports with a reported estimated end date; reports without one are excluded. Estimated dates may change and do not guarantee local stock. The reported strength values below are condensed product information, not prescribed doses; combination ingredients and concentration denominators may not be preserved. Products are grouped by name across manufacturers and strengths; the displayed end date is the earliest estimate in each group and may already have passed. It does not mean every product in the group will be available on that date. Check the original report and product information before identifying or prescribing a product. Use <a href="https://www.canada.ca/en/health-canada/services/drugs-health-products/drug-products/drug-shortages/information-health-care-providers.html">Health Canada’s guidance on finding current shortage reports</a> and consult your pharmacy about local availability.</p>
 
 <p id="shortage-refresh-ts"><strong>Last refreshed:</strong> loading...</p>
 <label for="shortage-search"><strong>Search drugs:</strong></label>
@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", async function () {
         const doseText = Array.isArray(entry.doses) && entry.doses.length ? entry.doses.join(', ') : 'n/a';
         const etaText = fmtDate(entry.expectedBackInStockDate);
         const drug = entry.drug || "Unnamed product";
-        return `<li><strong>${esc(drug)}</strong> | Dose(s): ${esc(doseText)} | Estimated end: ${esc(etaText)}</li>`;
+        return `<li><strong>${esc(drug)}</strong> | Reported strength values: ${esc(doseText)} | Estimated end: ${esc(etaText)}</li>`;
       })
       .join('');
   }
