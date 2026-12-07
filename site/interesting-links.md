@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-12
+last_updated: 2026-12-07
 layout: links-page
 title: Interesting Links
 description: Brief notes on articles, essays, and resources worth passing along.
