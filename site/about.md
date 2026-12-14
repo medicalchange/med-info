@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-07
+last_updated: 2026-12-14
 layout: links-page
 title: About this site
 permalink: /about/
